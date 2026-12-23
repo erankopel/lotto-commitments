@@ -4,7 +4,7 @@ Timestamped hash commitments for a pre-registered number-guessing experiment on 
 
 ## Protocol
 
-- Six columns per draw, six numbers from 1 to 37 in each column. The strong number is excluded from scoring.
+- Six columns per draw, six numbers from 1 to 37 in each column. The strong number is fixed at 1 in every column for the whole series, as already submitted for Official Draw #1, and is excluded from scoring.
 - Columns follow a 21-slot template: 15 bridge numbers, one for each pair of columns, and 6 private numbers, one per column. Every pair of columns shares exactly one number, no number appears in more than two columns, and 21 distinct numbers are used.
 - A draw succeeds if at least two columns each match at least three of the six drawn numbers.
 - Exact success probability per draw: 5,855/332,112 = 1.7630%.

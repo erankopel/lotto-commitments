@@ -1,0 +1,4 @@
+Official Draw #2, Israeli Lotto, draw date 2026-12-29.
+Commitment JSON SHA-256: 682fe5cb7b6f4120a808955361ca97b33c7bfff054d7d88060ab5e09515808d4
+External RFC 3161 timestamp (FreeTSA) in official-draw-2.tsr.b64, granted 2026-12-28 08:39:35 GMT, before the draw.
+The commitment JSON itself, with the columns, will be published here after the draw for verification against this hash.

@@ -1,0 +1,4 @@
+Official Draw #3, Israeli Lotto, draw date 2027-01-02.
+Commitment JSON SHA-256: 7095005ff4a0f3ded98b1d9c6530b63c0d2bfbb5153ee843d28182f2150b71e7
+External RFC 3161 timestamp (FreeTSA) in official-draw-3.tsr.b64, granted 2026-12-31 03:42:22 GMT, before the draw.
+The commitment JSON itself, with the columns, will be published here after the draw for verification against this hash.
